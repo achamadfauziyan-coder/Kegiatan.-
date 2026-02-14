@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>OSIM | Dokumentasi Kegiatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>OSIM | Dokumentasi Kegiatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header class="header">
+<img class="img/logo-osis.png" class="logo">
+<div class="judul">
+    <h1>OSIM</h1>
+    <p>Dokumentasi Kegiatan</p>
+  </div>
+  
+  <img src="img/logo-mts.png" class="logo">
+</header>
+
+  <main class="container">
+
+    <input type="text" id="namaKegiatan" placeholder="Nama Kegiatan" class="input">
+
+    <input type="date" id="tanggalKegiatan" class="input">
+
+    <label class="upload-box">
+      <hr class="divider">
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      📷 Upload Foto Kegiatan
+    </label>
+
+    <div class="preview">
+      <h3 id="judulKegiatan"></h3>
+      <p id="tglKegiatan"></p>
+      <img id="previewImg">
+    </div>
+
+  </main>
+
+  <footer>
+    © OSIM
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

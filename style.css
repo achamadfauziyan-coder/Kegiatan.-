@@ -1,0 +1,210 @@
+/* =====================
+   RESET & BODY
+===================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #e8f5e9, #f1f8e9);
+  animation: bgMove 8s ease-in-out infinite alternate;
+}
+
+/* Animasi background */
+@keyframes bgMove {
+  from { background-position: top; }
+  to { background-position: bottom; }
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 22px;
+  background: linear-gradient(
+    135deg,
+    #1b5e20,
+    #2e7d32,
+    #f9a825
+  );
+  color: white;
+  animation: slideDown 0.9s ease-out;
+}
+
+/* Animasi header masuk */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================
+   LOGO
+===================== */
+.logo {
+  width: 80px;
+  height: auto;
+  animation: floatLogo 3s ease-in-out infinite;
+}
+
+/* Logo gerak naik turun */
+@keyframes floatLogo {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* =====================
+   JUDUL
+===================== */
+.judul {
+  text-align: center;
+}
+
+.judul h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #ffffff;
+  text-shadow: 0 3px 6px rgba(0,0,0,0.35);
+  animation: pulseText 2.5s ease-in-out infinite;
+}
+
+.judul p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #fffde7;
+  animation: fadeUp 1.2s ease-out;
+}
+
+/* Judul berdenyut */
+@keyframes pulseText {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+/* =====================
+   CONTAINER / CARD
+===================== */
+.container {
+  max-width: 420px;
+  margin: -40px auto 30px;
+  background: linear-gradient(180deg, #ffffff, #f1f8e9);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+/* Card mengambang */
+@keyframes floatCard {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* =====================
+   INPUT
+===================== */
+.input {
+  width: 100%;
+  border: 2px solid #cddc39;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2e7d32;
+  box-shadow: 0 0 10px rgba(46,125,50,0.4);
+}
+
+/* =====================
+   UPLOAD BUTTON
+===================== */
+.upload-box {
+  background: linear-gradient(135deg, #43a047, #fbc02d);
+  color: #1b5e20;
+  font-weight: bold;
+  border-radius: 16px;
+  padding: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: glowBtn 2s infinite;
+}
+
+/* Tombol menyala */
+@keyframes glowBtn {
+  0% { box-shadow: 0 0 0 rgba(251,192,45,0); }
+  50% { box-shadow: 0 0 18px rgba(251,192,45,0.8); }
+  100% { box-shadow: 0 0 0 rgba(251,192,45,0); }
+}
+
+.upload-box:hover {
+  transform: scale(1.07);
+}
+
+/* =====================
+   DIVIDER
+===================== */
+.divider {
+  height: 4px;
+  background: linear-gradient(90deg, #2e7d32, #fbc02d);
+  border: none;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* =====================
+   PREVIEW
+===================== */
+.preview h3 {
+  color: #1b5e20;
+  margin-bottom: 5px;
+  animation: fadeUp 1s ease-out;
+}
+
+.preview p {
+  font-size: 13px;
+  color: #555;
+}
+
+.preview img {
+  width: 100%;
+  margin-top: 12px;
+  display: none;
+  border-radius: 10px;
+  animation: zoomImg 0.8s ease-out;
+}
+
+/* Foto zoom saat muncul */
+@keyframes zoomImg {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: #555;
+  padding: 18px;
+  animation: fadeUp 1.5s ease-out;
+}
+
+/* Fade umum */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
